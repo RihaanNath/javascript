@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Favorite Person Profile</title>
+</head>
+
+<body>
+    <h1>My Favorite Person</h1>
+    <p id="name"></p>
+    <p id="favcolor"></p>
+    <p id="favhobby"></p>
+
+    <script>
+        var myFavPerson = {
+            name: "Ridhay",
+            favcolor: "Red",
+            favhobby: "Play With Toys"
+        };
+
+        document.getElementById("name").innerHTML = "Name: " + myFavPerson.name;
+
+        document.getElementById("favcolor").innerHTML = "Fav color: " + myFavPerson.favcolor;
+
+        document.getElementById("favhobby").innerHTML = "Fav hobby: " + myFavPerson.favhobby;
+    </script>
+</body>
+
+</html>
